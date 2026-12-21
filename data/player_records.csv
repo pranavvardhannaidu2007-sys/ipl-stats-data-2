@@ -1,0 +1,92 @@
+player,team,matches,innings,runs,balls,fours,sixes,high_score,fifties,hundreds,sr,bowl_balls,runs_given,wickets,overs,econ,role
+KL Rahul,Punjab Kings,60,60,2094,1355,157,118,117,16,2,154.54,0,0,0,0.0,,Batter
+CH Gayle,Punjab Kings,60,60,1874,1282,151,97,104,13,2,146.18,0,0,0,0.0,,Batter
+N Rana,Kolkata Knight Riders,51,51,1655,1081,123,90,93,13,0,153.1,0,0,0,0.0,,Batter
+RV Uthappa,Kolkata Knight Riders,51,51,1590,1030,128,81,94,12,0,154.37,0,0,0,0.0,,Batter
+MA Agarwal,Punjab Kings,59,59,1572,1086,110,88,79,11,0,144.75,0,0,0,0.0,,Batter
+PP Shaw,Delhi Capitals,51,51,1558,1120,115,69,82,14,0,139.11,0,0,0,0.0,,Batter
+SK Raina,Chennai Super Kings,49,49,1532,988,114,88,88,11,0,155.06,0,0,0,0.0,,Batter
+CA Lynn,Kolkata Knight Riders,51,51,1528,992,124,85,85,10,0,154.03,0,0,0,0.0,,Batter
+S Dhawan,Delhi Capitals,51,51,1457,927,124,67,83,7,0,157.17,0,0,0,0.0,,Batter
+DK Karthik,Kolkata Knight Riders,50,50,1418,974,104,71,82,10,0,145.59,0,0,0,0.0,,Batter
+V Kohli,Royal Challengers Bangalore,47,47,1408,943,111,71,114,9,1,149.31,0,0,0,0.0,,Batter
+JC Buttler,Rajasthan Royals,53,53,1403,895,117,76,133,10,1,156.76,0,0,0,0.0,,Batter
+SR Watson,Chennai Super Kings,49,49,1395,870,111,78,108,10,1,160.34,0,0,0,0.0,,Batter
+SS Iyer,Delhi Capitals,51,51,1372,922,107,71,84,6,0,148.81,0,0,0,0.0,,Batter
+DA Warner,Sunrisers Hyderabad,43,43,1358,881,107,69,89,11,0,154.14,0,0,0,0.0,,Batter
+AM Rahane,Rajasthan Royals,53,53,1355,930,91,68,108,7,1,145.7,0,0,0,0.0,,Batter
+PA Patel,Royal Challengers Bangalore,47,47,1343,933,106,72,90,8,0,143.94,0,0,0,0.0,,Batter
+N Pooran,Punjab Kings,56,56,1342,860,108,70,104,3,1,156.05,0,0,0,0.0,,Batter
+SPD Smith,Rajasthan Royals,53,53,1337,837,114,70,76,9,0,159.74,0,0,0,0.0,,Batter
+SA Yadav,Mumbai Indians,46,46,1332,868,95,80,88,11,0,153.46,0,0,0,0.0,,Batter
+AT Rayudu,Chennai Super Kings,48,48,1329,874,100,67,90,9,0,152.06,0,0,0,0.0,,Batter
+RR Pant,Delhi Capitals,51,51,1318,841,118,65,78,7,0,156.72,0,0,0,0.0,,Batter
+DA Miller,Punjab Kings,58,58,1311,891,97,67,95,7,0,147.14,0,0,0,0.0,,Batter
+F du Plessis,Chennai Super Kings,49,49,1278,886,99,61,92,8,0,144.24,0,0,0,0.0,,Batter
+Q de Kock,Mumbai Indians,46,46,1277,884,98,65,132,7,1,144.46,0,0,0,0.0,,Batter
+JM Bairstow,Sunrisers Hyderabad,43,43,1257,821,111,62,96,12,0,153.11,0,0,0,0.0,,Batter
+R Parag,Rajasthan Royals,50,50,1221,807,85,73,82,7,0,151.3,0,0,0,0.0,,Batter
+SV Samson,Rajasthan Royals,53,53,1213,764,97,73,82,5,0,158.77,0,0,0,0.0,,Batter
+KA Pollard,Mumbai Indians,42,42,1176,761,103,57,69,7,0,154.53,0,0,0,0.0,,Batter
+AB de Villiers,Royal Challengers Bangalore,47,47,1119,717,76,61,93,4,0,156.07,0,0,0,0.0,,Batter
+Ishan Kishan,Mumbai Indians,46,46,1088,739,81,56,82,4,0,147.23,0,0,0,0.0,,Batter
+MP Stoinis,Royal Challengers Bangalore,46,46,1076,742,84,58,69,5,0,145.01,0,0,0,0.0,,Batter
+MS Dhoni,Chennai Super Kings,46,46,1068,688,59,76,77,6,0,155.23,0,0,0,0.0,,Batter
+RG Sharma,Mumbai Indians,46,46,1064,756,88,42,90,4,0,140.74,0,0,0,0.0,,Batter
+S Dube,Royal Challengers Bangalore,45,45,1052,718,88,50,73,5,0,146.52,0,0,0,0.0,,Batter
+MK Pandey,Sunrisers Hyderabad,43,43,1050,737,80,52,95,6,0,142.47,0,0,0,0.0,,Batter
+Vijay Shankar,Sunrisers Hyderabad,40,40,1022,630,84,55,81,6,0,162.22,0,0,0,0.0,,Batter
+KS Williamson,Sunrisers Hyderabad,43,43,1008,702,74,47,100,6,1,143.59,0,0,0,0.0,,Batter
+HH Pandya,Mumbai Indians,46,40,996,602,85,58,104,4,1,165.45,816,1299,34,136.0,9.55,All-rounder
+C Munro,Delhi Capitals,50,50,992,685,68,49,79,2,0,144.82,0,0,0,0.0,,Batter
+Mandeep Singh,Punjab Kings,49,49,990,675,70,56,71,3,0,146.67,0,0,0,0.0,,Batter
+Shubman Gill,Kolkata Knight Riders,47,47,961,660,84,46,67,1,0,145.61,0,0,0,0.0,,Batter
+AR Patel,Delhi Capitals,51,41,879,569,72,46,77,2,0,154.48,904,1392,26,150.4,9.24,All-rounder
+MM Ali,Royal Challengers Bangalore,47,40,864,520,72,46,67,3,0,166.15,823,1266,30,137.1,9.23,All-rounder
+SM Curran,Punjab Kings,60,35,850,479,71,54,78,5,0,177.45,1057,1728,33,176.1,9.81,All-rounder
+KM Jadhav,Chennai Super Kings,42,42,797,528,56,45,83,4,0,150.95,0,0,0,0.0,,Batter
+BA Stokes,Rajasthan Royals,53,41,790,502,63,44,71,1,0,157.37,921,1394,33,153.3,9.08,All-rounder
+SP Narine,Kolkata Knight Riders,51,43,706,480,59,36,60,2,0,147.08,905,1380,42,150.5,9.15,All-rounder
+AD Russell,Kolkata Knight Riders,51,33,705,420,53,45,61,3,0,167.86,900,1470,24,150.0,9.8,All-rounder
+S Gopal,Rajasthan Royals,53,35,692,451,58,32,67,2,0,153.44,902,1460,39,150.2,9.71,All-rounder
+DJ Hooda,Sunrisers Hyderabad,33,33,679,441,56,37,53,2,0,153.97,0,0,0,0.0,,Batter
+CH Morris,Delhi Capitals,51,32,634,452,54,27,51,1,0,140.27,893,1410,32,148.5,9.47,All-rounder
+JC Archer,Rajasthan Royals,53,29,581,355,45,35,55,1,0,163.66,1199,1837,36,199.5,9.19,All-rounder
+KH Pandya,Mumbai Indians,46,34,552,376,56,19,59,1,0,146.81,810,1155,25,135.0,8.56,All-rounder
+Washington Sundar,Royal Challengers Bangalore,47,30,551,352,49,27,55,1,0,156.53,804,1268,22,134.0,9.46,All-rounder
+RA Jadeja,Chennai Super Kings,49,33,522,353,37,32,52,1,0,147.88,862,1362,44,143.4,9.48,All-rounder
+Shakib Al Hasan,Sunrisers Hyderabad,43,25,483,333,34,27,67,1,0,145.05,719,1078,30,119.5,9.0,All-rounder
+K Rabada,Delhi Capitals,51,27,455,277,49,18,53,1,0,164.26,1186,1971,52,197.4,9.97,All-rounder
+JJ Bumrah,Mumbai Indians,46,29,401,259,42,17,55,1,0,154.83,1070,1574,43,178.2,8.83,All-rounder
+DL Chahar,Chennai Super Kings,49,24,386,250,32,20,44,0,0,154.4,1145,1683,50,190.5,8.82,All-rounder
+Rashid Khan,Sunrisers Hyderabad,43,22,385,294,22,21,45,0,0,130.95,968,1430,38,161.2,8.86,All-rounder
+Mohammed Shami,Punjab Kings,60,27,358,268,24,16,29,0,0,133.58,1389,2150,51,231.3,9.29,All-rounder
+YS Chahal,Royal Challengers Bangalore,47,20,347,222,26,21,57,1,0,156.31,1074,1578,39,179.0,8.82,All-rounder
+Kuldeep Yadav,Kolkata Knight Riders,51,24,286,188,27,11,35,0,0,152.13,1198,1879,35,199.4,9.41,All-rounder
+AJ Tye,Rajasthan Royals,53,21,275,188,33,6,29,0,0,146.28,1189,1676,48,198.1,8.46,All-rounder
+NA Saini,Royal Challengers Bangalore,47,19,266,164,19,15,34,0,0,162.2,1049,1629,43,174.5,9.32,All-rounder
+SL Malinga,Mumbai Indians,46,17,247,146,20,13,49,0,0,169.18,1045,1628,44,174.1,9.35,All-rounder
+Harbhajan Singh,Chennai Super Kings,49,17,246,154,19,16,52,1,0,159.74,1110,1694,39,185.0,9.16,All-rounder
+PP Chawla,Kolkata Knight Riders,51,15,218,137,15,13,55,1,0,159.12,1169,1836,34,194.5,9.42,All-rounder
+JD Unadkat,Rajasthan Royals,53,16,201,152,17,10,34,0,0,132.24,935,1479,30,155.5,9.49,All-rounder
+TA Boult,Delhi Capitals,51,10,182,126,17,10,46,0,0,144.44,918,1433,30,153.0,9.37,Bowler
+B Kumar,Sunrisers Hyderabad,43,16,167,116,11,8,35,0,0,143.97,934,1543,33,155.4,9.91,Bowler
+R Ashwin,Punjab Kings,60,16,165,116,14,10,29,0,0,142.24,1362,2208,56,227.0,9.73,Bowler
+I Sharma,Delhi Capitals,51,16,153,108,8,11,47,0,0,141.67,1173,1809,40,195.3,9.25,Bowler
+Sandeep Sharma,Sunrisers Hyderabad,43,10,138,98,10,6,39,0,0,140.82,770,1149,27,128.2,8.95,Bowler
+UT Yadav,Royal Challengers Bangalore,47,13,122,108,8,6,32,0,0,112.96,835,1332,28,139.1,9.57,Bowler
+Prasidh Krishna,Kolkata Knight Riders,51,10,111,71,8,7,38,0,0,156.34,918,1311,41,153.0,8.57,Bowler
+DS Kulkarni,Rajasthan Royals,53,10,97,69,10,4,24,0,0,140.58,924,1426,36,154.0,9.26,Bowler
+RD Chahar,Mumbai Indians,46,13,82,57,8,3,21,0,0,143.86,828,1390,32,138.0,10.07,Bowler
+Mujeeb Ur Rahman,Punjab Kings,60,9,81,44,5,5,16,0,0,184.09,1074,1617,34,179.0,9.03,Bowler
+Mohammed Siraj,Royal Challengers Bangalore,47,9,58,49,5,1,22,0,0,118.37,828,1348,35,138.0,9.77,Bowler
+A Mishra,Delhi Capitals,51,5,53,30,3,4,30,0,0,176.67,912,1422,21,152.0,9.36,Bowler
+Imran Tahir,Chennai Super Kings,49,5,50,41,6,1,29,0,0,121.95,864,1299,39,144.0,9.02,Bowler
+Arshdeep Singh,Punjab Kings,60,5,47,41,5,1,18,0,0,114.63,1073,1663,45,178.5,9.3,Bowler
+Shivam Mavi,Kolkata Knight Riders,51,3,41,26,1,4,22,0,0,157.69,918,1490,35,153.0,9.74,Bowler
+MJ McClenaghan,Mumbai Indians,46,7,34,23,2,3,8,0,0,147.83,819,1414,25,136.3,10.36,Bowler
+Khaleel Ahmed,Sunrisers Hyderabad,43,3,31,23,2,2,18,0,0,134.78,757,1201,32,126.1,9.52,Bowler
+SN Thakur,Chennai Super Kings,49,3,30,24,1,1,12,0,0,125.0,864,1377,38,144.0,9.56,Bowler
+M Ashwin,Punjab Kings,60,0,0,0,0,0,0,0,0,,1065,1634,51,177.3,9.21,Bowler
+DJ Bravo,Chennai Super Kings,49,0,0,0,0,0,0,0,0,,864,1404,34,144.0,9.75,Bowler
+Siddarth Kaul,Sunrisers Hyderabad,43,0,0,0,0,0,0,0,0,,731,1180,27,121.5,9.69,Bowler

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>IPL Analytics Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <button id="th" title="Switch light / dark">◐ Theme</button>
+      <h1>🏏 IPL Analytics Dashboard</h1>
+      <p>Interactive version of <code>ipl_visualization_v3.py</code>: team, toss, batting, bowling and player records.</p>
+      <span class="chip">Sample data · real player names, simulated stats</span>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap" id="nav"></div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <div id="app"></div>
+      <footer>
+        Names follow the Kaggle style (e.g. “V Kohli”) with 2019-style squads. Runs, wickets and results are simulated for practice.
+        Run the Python script on the real Kaggle CSV files to get true records.
+      </footer>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
